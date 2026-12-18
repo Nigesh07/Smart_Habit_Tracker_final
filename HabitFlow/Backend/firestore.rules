@@ -1,0 +1,160 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function isNonEmptyString(val, maxLen) {
+      return val is string && val.size() > 0 && val.size() <= maxLen;
+    }
+
+    function isValidCategory(category) {
+      return category in [
+        'fitness',
+        'reading',
+        'mindfulness',
+        'hydration',
+        'study',
+        'productivity',
+        'sleep',
+        'nutrition',
+        'personal',
+        'other'
+      ];
+    }
+
+    function isValidFrequency(freq) {
+      return freq in ['daily', 'weekdays', 'weekends', 'custom'];
+    }
+
+    function isValidStatus(status) {
+      return status in ['completed', 'pending', 'skipped'];
+    }
+
+    function isValidLifecycleEvent(eventType) {
+      return eventType in ['created', 'archived', 'restored'];
+    }
+
+    function isValidWeekdays(weekdays) {
+      return weekdays is list
+        && weekdays.size() >= 1
+        && weekdays.size() <= 7;
+    }
+
+    function isValidDateKey(dateKey) {
+      return dateKey is string && dateKey.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$');
+    }
+
+    function validateUserDoc(userId, isCreate) {
+      let data = request.resource.data;
+      return data.keys().hasAll(['uid', 'name', 'email', 'timeZoneIdentifier', 'updatedAt'])
+        && data.uid == userId
+        && isNonEmptyString(data.name, 100)
+        && isNonEmptyString(data.email, 254)
+        && isNonEmptyString(data.timeZoneIdentifier, 100)
+        && data.updatedAt is timestamp
+        && (!isCreate || (data.keys().hasAll(['createdAt']) && data.createdAt is timestamp))
+        && (isCreate || data.createdAt == resource.data.createdAt);
+    }
+
+    function validateHabitDoc(userId, habitId, isCreate) {
+      let data = request.resource.data;
+      return data.keys().hasAll([
+          'id', 'userId', 'title', 'category', 'frequency',
+          'selectedWeekdays', 'startDate', 'reminderEnabled',
+          'reminderHour', 'reminderMinute', 'notes',
+          'isArchived', 'deletionPending', 'updatedAt'
+        ])
+        && data.id == habitId
+        && data.userId == userId
+        && isNonEmptyString(data.title, 80)
+        && isValidCategory(data.category)
+        && isValidFrequency(data.frequency)
+        && isValidWeekdays(data.selectedWeekdays)
+        && data.startDate is timestamp
+        && data.reminderEnabled is bool
+        && data.reminderHour is int && data.reminderHour >= 0 && data.reminderHour <= 23
+        && data.reminderMinute is int && data.reminderMinute >= 0 && data.reminderMinute <= 59
+        && data.notes is string && data.notes.size() <= 300
+        && data.isArchived is bool
+        && (!('archivedAt' in data) || data.archivedAt == null || data.archivedAt is timestamp)
+        && data.deletionPending is bool
+        && data.updatedAt is timestamp
+        && (!isCreate || (data.keys().hasAll(['createdAt']) && data.createdAt is timestamp))
+        && (isCreate || (
+          data.userId == resource.data.userId
+          && data.id == resource.data.id
+          && data.createdAt == resource.data.createdAt
+        ));
+    }
+
+    function validateLogDoc(habitId, dateKey) {
+      let data = request.resource.data;
+      return data.keys().hasAll(['habitId', 'dateKey', 'status', 'scheduledDate', 'updatedAt'])
+        && data.habitId == habitId
+        && data.dateKey == dateKey
+        && isValidDateKey(dateKey)
+        && isValidStatus(data.status)
+        && data.scheduledDate is timestamp
+        && (!('completedAt' in data) || data.completedAt == null || data.completedAt is timestamp)
+        && data.updatedAt is timestamp;
+    }
+
+    function validateScheduleHistoryDoc() {
+      let data = request.resource.data;
+      return data.keys().hasAll(['frequency', 'selectedWeekdays', 'effectiveDate'])
+        && isValidFrequency(data.frequency)
+        && isValidWeekdays(data.selectedWeekdays)
+        && data.effectiveDate is timestamp;
+    }
+
+    function validateLifecycleHistoryDoc() {
+      let data = request.resource.data;
+      return data.keys().hasAll(['eventType', 'effectiveDate'])
+        && isValidLifecycleEvent(data.eventType)
+        && data.effectiveDate is timestamp;
+    }
+
+    match /users/{userId} {
+      allow read: if isOwner(userId);
+      allow create: if isOwner(userId) && validateUserDoc(userId, true);
+      allow update: if isOwner(userId) && validateUserDoc(userId, false);
+      allow delete: if false;
+
+      match /habits/{habitId} {
+        allow read: if isOwner(userId);
+        allow create: if isOwner(userId) && validateHabitDoc(userId, habitId, true);
+        allow update: if isOwner(userId) && validateHabitDoc(userId, habitId, false);
+        allow delete: if isOwner(userId);
+
+        match /logs/{dateKey} {
+          allow read: if isOwner(userId);
+          allow create, update: if isOwner(userId) && validateLogDoc(habitId, dateKey);
+          allow delete: if isOwner(userId);
+        }
+
+        match /scheduleHistory/{versionId} {
+          allow read, delete: if isOwner(userId);
+          allow create, update: if isOwner(userId) && validateScheduleHistoryDoc();
+        }
+
+        match /lifecycleHistory/{eventId} {
+          allow read, delete: if isOwner(userId);
+          allow create, update: if isOwner(userId) && validateLifecycleHistoryDoc();
+        }
+      }
+    }
+
+    // Explicitly deny access to any unspecified collection or document path.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

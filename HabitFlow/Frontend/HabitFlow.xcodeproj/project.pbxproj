@@ -1,0 +1,1511 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01E9E25FF59C74D9B6C794C6 /* HabitListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF1B466AE5B72A3D127B3254 /* HabitListView.swift */; };
+		05D2DB85EBDC0A3F5A41ADA3 /* HabitFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2E340645E92B56AAFAA1912 /* HabitFormView.swift */; };
+		09DE728AE4406C3D6786B7E4 /* StatusBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF2157D1082D4ABB968010A2 /* StatusBadge.swift */; };
+		0BDD49A11D935662C556AA26 /* DateHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CC92AA411AF6E5FB4DD41BC /* DateHelper.swift */; };
+		0C759F16F390784E38C9D272 /* Validators.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDF8AADA53BCD2F38DA03202 /* Validators.swift */; };
+		0C9AE73AE95BAD24500EC830 /* HabitDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9427D06034EE594DFD7AB205 /* HabitDetailViewModel.swift */; };
+		0CC10ADFB3F51F1811807FB3 /* HabitMetricsCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 261B2751F359F9C5A2C46FAD /* HabitMetricsCard.swift */; };
+		0DE284C673BD9A5765036833 /* ArchivedHabitsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBCDDAABDECBBF58C8AB2D30 /* ArchivedHabitsViewModel.swift */; };
+		0E77D983348D8CF081A15A91 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77F441F40C3C21812CB9244A /* AppConfig.swift */; };
+		10141E2594C6BFC580E457B4 /* BiometricLockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 519B01C20ED8E11A26765BFF /* BiometricLockView.swift */; };
+		10D277926B708DB08F5E1FED /* EditProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F829069440BB231B2F910B9 /* EditProfileViewModel.swift */; };
+		11A4D58F65225F2338109FC9 /* FirebaseConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5113FE1553963B7BE6F12BEE /* FirebaseConfig.swift */; };
+		1440915344B42E57087E5284 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F77CDDE84549B69C22D69A36 /* ProfileViewModel.swift */; };
+		14B1C9641513D1F4BE9B9A40 /* HabitListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 949BC48B48DB7EF380DCA52F /* HabitListViewModel.swift */; };
+		1590BFFA81C0C28690EF9EC2 /* AppError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32F50DD48EBBE440E245305E /* AppError.swift */; };
+		15CBBAEF2CAF1AA773ABF321 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0FC6E7E69C3B7EA5C3A989 /* AppColors.swift */; };
+		19ABB2FB8F7BE1C0F57D7E65 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3E510E6BF57BE75699060651 /* Assets.xcassets */; };
+		1AE5E33A0AC1871157F8DCDF /* AddHabitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63A74895EFF3D18E50F90A7D /* AddHabitView.swift */; };
+		1C77F9A45BD360D1DC07E28B /* UserRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C844594FD0F57BD58C9FD65 /* UserRepositoryProtocol.swift */; };
+		1F3DAC2D30D4F856002A092D /* WeeklyCompletionCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F3DAC2C30D4F856002A092D /* WeeklyCompletionCard.swift */; };
+		1F3DAC2F30D4F8A8002A092D /* ErrorBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F3DAC2E30D4F8A8002A092D /* ErrorBanner.swift */; };
+		1F3DAC3130D4F8A8002A092D /* SectionHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F3DAC3030D4F8A8002A092D /* SectionHeader.swift */; };
+		1F3DAC3330D4FDAE002A092D /* HabitFlowTheme.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1F3DAC3230D4FDAE002A092D /* HabitFlowTheme.xcassets */; };
+		2104AEA2FEE3B9D3124CD703 /* BiometricViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C78CF3DC0B2D0EB8134C31A /* BiometricViewModel.swift */; };
+		27A168D2BE1A582832694D03 /* SecureInputField.swift in Sources */ = {isa = PBXBuildFile; fileRef = B56CF2D44BE0AE644F6FFD58 /* SecureInputField.swift */; };
+		2BA2FF888AB2DEA8566331C5 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 4D892177225CC1C99DF8C350 /* FirebaseFirestore */; };
+		2EB9D568306CCC00058EE29D /* GreetingHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB911CF30F97B90F0DBF0569 /* GreetingHeader.swift */; };
+		3457851CA9F48BA9257AD23D /* TodayHabitsSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ACF82323FFEDF84ACF12DF4 /* TodayHabitsSection.swift */; };
+		35367D8557B92ED1F8B8192D /* TrackingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7725DFFD7F0E230CFDFAAB10 /* TrackingView.swift */; };
+		390E63CB3A9DA33D13B067F8 /* ValidatorsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B761C28F576C4B7B55A262A /* ValidatorsTests.swift */; };
+		3A25CB0A58A391ADBF95AEBC /* UserRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 093EB3EABB44A5B6A4187DCE /* UserRepository.swift */; };
+		3B31F0CAC746A0FF5F33FC2F /* MockHabitLogRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE276AC94FF5B3E551F6DE6A /* MockHabitLogRepository.swift */; };
+		3C6F023FE689DEF7764A6733 /* HabitModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21FA70A11B696B07F81E1AA2 /* HabitModel.swift */; };
+		3C7688B28278515E69BE81DD /* HabitMetricsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2298DF5E375468FEF444C2E /* HabitMetricsModel.swift */; };
+		3D08AC54E7133828B3F6C28D /* PreviewData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 448715D84CF16821AD5A9B5E /* PreviewData.swift */; };
+		3D64B084E231C57C5DEFD5A7 /* UserModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19B87EFC58F445AF0186AF26 /* UserModel.swift */; };
+		40014B20D9D4AF6E1A078586 /* AppTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = 671E152CD76929110E649872 /* AppTypography.swift */; };
+		4055FE087FE5CAEB52E9E2C4 /* DailyProgressCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38F1186F88CBA4CD8F53ADC4 /* DailyProgressCard.swift */; };
+		4191902BB59C5C60F05B365E /* DashboardModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BACEDD8BBC74E5992ED6039C /* DashboardModel.swift */; };
+		44436A1A43C6A343E59A16A9 /* EditHabitViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2F9BE7B8ABA1024AE754D5B /* EditHabitViewModel.swift */; };
+		45C43BE6B05959BCC287A754 /* StatisticsServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 078E2F67B942BB93F6350E9A /* StatisticsServiceTests.swift */; };
+		4F1712F6A922B64B860F60B5 /* HabitStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC8424E89930772A0FEE299C /* HabitStatus.swift */; };
+		50A111254D4E175ADA1A8E16 /* FirebaseAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB019384DB7F3B6D93C0C8B2 /* FirebaseAuthService.swift */; };
+		52FF0468DAF92B76A64E6C26 /* CategoryDistributionChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E5827B681070ADCC8A2FD63 /* CategoryDistributionChart.swift */; };
+		53098C546C47A2E0BF8C55BD /* HabitScheduleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A71B13A5979BE7E20613562 /* HabitScheduleTests.swift */; };
+		533F9F445081E3DD06B07E3B /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8B8B66983D152F3F56E17C6 /* StatisticsView.swift */; };
+		5573151946EBD8B12C975D39 /* HabitListViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B72C695A0B9BD135B9EA61A8 /* HabitListViewModelTests.swift */; };
+		56EB748BB8AE25AC458C9E44 /* DashboardViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F382A1BAF84CD436E33E7E6A /* DashboardViewModelTests.swift */; };
+		5789F1A18CFF6645509CDE7D /* StreakCalculationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31446557C97C7984F9813CA4 /* StreakCalculationTests.swift */; };
+		580C8DDACAF7F86C8E632688 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA8CCD61B3DB29ABBD5567A9 /* AppTheme.swift */; };
+		58347ED1CDA3EC8ECDC993E1 /* AddHabitViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98549E4B39CDB7ED1700609D /* AddHabitViewModelTests.swift */; };
+		598948C72BE4068FF923D5CB /* DashboardStatsCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51D49810741AEAEAC0625015 /* DashboardStatsCard.swift */; };
+		5C9B54ABF09D3F715FE6AA6F /* NavigationUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 658442BA4902230097B5664A /* NavigationUITests.swift */; };
+		5E3BF468F73BFEDB8C32BA64 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69837330260C0809261BB7EC /* SettingsView.swift */; };
+		69BB1C5BB7F2BA005CF209C1 /* CustomTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1772D40894C246E47126E242 /* CustomTextField.swift */; };
+		6F3AF01463E736FE5D611176 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C5414FD5FF632A4322133F5 /* DashboardView.swift */; };
+		6F46342E290518BCDF47DCB3 /* AppDependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6918B9BEACD1B021A03DE44 /* AppDependencies.swift */; };
+		73408F54F809FCF247AF82BF /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59354E34C9B0C50C25EAD674 /* RootView.swift */; };
+		735240975DDB17BE68B8F69B /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25F10525ED7D4F621A88B52B /* SettingsViewModel.swift */; };
+		7DA0B123C5F14B397C2AAB33 /* MockAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59853E251FAA187E6E09CA51 /* MockAuthService.swift */; };
+		838FCB76991B41DA1D9FB81E /* EditProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79EF25FB32A05C32FA70BA52 /* EditProfileView.swift */; };
+		83BAC821C8647614AE808B41 /* HabitFrequency.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0E6487B7C2467AA351FA958 /* HabitFrequency.swift */; };
+		84859D14A4A6AE097B54A6F9 /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9CB94F819625B7C394879A /* DashboardViewModel.swift */; };
+		864943CCD1297BA0BF522F20 /* HabitFilterModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DFA998BE27A8B0C2C6D7CA8 /* HabitFilterModel.swift */; };
+		866D5356AB678F66AC5FD2B2 /* RegisterViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DBA7AF5A45175AFFC6D304B /* RegisterViewModel.swift */; };
+		868B3E1160523EDBBB94CCBA /* HabitLogModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79F3CE935853271016C7EB80 /* HabitLogModel.swift */; };
+		89676C412CEBB484EA5276E5 /* BiometricSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DE7DBF40215F6A35216E71A /* BiometricSetupView.swift */; };
+		89D40F4A795566EC5000943D /* ForgotPasswordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23B2EB355AB1D978B053577E /* ForgotPasswordView.swift */; };
+		8A51486A22C71E2982FC2D82 /* HabitScheduleService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFCA213166236FD0C033C5D0 /* HabitScheduleService.swift */; };
+		8DA8D2B332FA67F6922D5F21 /* ErrorStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 118AA496D362AAB90B77BFCD /* ErrorStateView.swift */; };
+		901FAED85FA43CA808F80BE0 /* StatusSelector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03E998A81649623A2ACF6504 /* StatusSelector.swift */; };
+		910454BC1CA02E0BDC7D7802 /* UserSettingsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165B01D78692753C611AE97 /* UserSettingsModel.swift */; };
+		918722430C619CBACD2BAE42 /* MonthlyProgressChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC59FFF520532B36537EEA10 /* MonthlyProgressChart.swift */; };
+		95760167F53FFF1C0611C9E8 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 855E75EECDCCCB947FC002D6 /* KeychainService.swift */; };
+		97197C024E58C36B8BC37FC1 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9603793D39E6732F8BE14354 /* MainTabView.swift */; };
+		99BACC89A24894B325694151 /* StreakCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4DC78939A0B0C631D0D969 /* StreakCard.swift */; };
+		99D4BDAD1E263BA50AF080BD /* HabitCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4214415B8A1271543B121C0 /* HabitCard.swift */; };
+		9A01F17BE5D902B82F3B59A1 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA732A8D25BF0AA4DADCAFF5 /* LoginView.swift */; };
+		9A60B510A1DDBCF3A357C05B /* WeeklyProgressChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6E064C7629351DAA0B16EAD /* WeeklyProgressChart.swift */; };
+		9A6D6403C5D3FBEDF7B7F378 /* HabitFilterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE3F537183D019A19F0015D5 /* HabitFilterView.swift */; };
+		9AAB13B07B1940A9E2E982C5 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AE8852C0796E2F0ABAF1CD4 /* NotificationService.swift */; };
+		9E626AF634BF1E3A7C8D7211 /* MockUserRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87A202257AEB0EA611C340EF /* MockUserRepository.swift */; };
+		9F43F8544F027F73EBDA5E3A /* HabitScheduleModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 887AACB7F2DB1A3EC3A629AF /* HabitScheduleModel.swift */; };
+		A14E9B508B0F47D148804171 /* HabitHistoryRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1A75DF41CBE7192FDE233FE /* HabitHistoryRow.swift */; };
+		A209907F624157C4157751CA /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 657429FE79D255A0ED5BAA4C /* GoogleService-Info.plist */; };
+		A20AB558E91E5DAE439E33A4 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C5B8C02FAB4A4B7FE9C31F5 /* ProfileView.swift */; };
+		A308303F9B5DB3DF842487C7 /* HabitRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79806F45F4CCABEAC7D69FF5 /* HabitRepository.swift */; };
+		A8904836CA6984400D5B218A /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = B54CFD5B43FB6E668AACC26D /* Constants.swift */; };
+		AB448F1F3EC9AB76F9A59A02 /* PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E11619D2607863E27129AF7 /* PrimaryButton.swift */; };
+		AC6762738097AB61114E3553 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6570AC015EC4CBA705ECD224 /* AppState.swift */; };
+		AD88E0F5991F0B685EC5E8CD /* ForgotPasswordViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1532FA3EAF128D4CB8B74013 /* ForgotPasswordViewModel.swift */; };
+		AE8C899E389EECB184DC2A58 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 2B9DF0A1F42BDEB16657BA1A /* FirebaseCore */; };
+		AEFDAAE8119F9C8097FF3F27 /* DailyTrackingModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DB9AEBE335061BBB16EC185 /* DailyTrackingModel.swift */; };
+		B0B109573108DB4EE80FDD96 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6780F5B589D7D2F61F8F88A9 /* LoadingView.swift */; };
+		B264D3824F981F001D5950EC /* StreakCalculationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F51BB0047D61E070D208FD0F /* StreakCalculationService.swift */; };
+		B563881E471C3CD9E03A1731 /* Date+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63E0A541DC96A7DBF9DC9685 /* Date+Extensions.swift */; };
+		B567894652773280FB8B9BF4 /* BiometricService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43D0FA5F53A66025F3CD2CB8 /* BiometricService.swift */; };
+		B738AF9CDE9FDDE66D5C1C8E /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3503090E3FA7876AA8C93D3 /* LoginViewModel.swift */; };
+		B8723521A85D58F7C939809E /* AuthServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = E181FAB05EB922B3A5413B96 /* AuthServiceProtocol.swift */; };
+		BA7F7ABB38ECB00DF8030997 /* HabitDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14B7120555C6E0A3C6481ABE /* HabitDetailView.swift */; };
+		C27B65CE072DF23CC90B1E33 /* StatisticsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67E17C046549297A30B79222 /* StatisticsModel.swift */; };
+		C362C44A43F3FE0E66C2C464 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 090C8FD9FAD7307D8A90A99B /* AppCoordinator.swift */; };
+		C3C35D19491B5AC0C26B9F73 /* AddHabitViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C79B19A2F070BF66144B8D0 /* AddHabitViewModel.swift */; };
+		C3F6D424A441FDCDF6616686 /* HabitLogRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BFA1A22FC3CFAAD06501439 /* HabitLogRepository.swift */; };
+		C996B727F61C899397E41053 /* HabitFlowApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F3646CE70186FBDD1B4C38E /* HabitFlowApp.swift */; };
+		CB19E1E811D3617D0255FDF3 /* BiometricState.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1309896AA2CB690D196D2DA /* BiometricState.swift */; };
+		CE3AB689020923A9E734A166 /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B416EC1EC465003278A691E8 /* EmptyStateView.swift */; };
+		CFDAD56C45941E35EE52850E /* AppRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = 188200A49BD8C21374F9510E /* AppRoute.swift */; };
+		CFE1B1EC7199FC11FFA3C1DA /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AFCD95F1835CF7C966F11DA /* SplashView.swift */; };
+		D29F8119C7C7A62D018CEA62 /* View+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFEA9C1C7E84C7EF63F7FBD0 /* View+Extensions.swift */; };
+		D323956E8BC67C136F01B2A6 /* EditHabitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B0E0333F6D0B72E12C01824 /* EditHabitView.swift */; };
+		D74D634EB8EC40D03B8073CD /* HabitCRUDUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAB61BEA4173B9075AE6F5F6 /* HabitCRUDUITests.swift */; };
+		D7B490D333F3EF771EE9EF07 /* FirestoreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87283152A3A260B80DE9875E /* FirestoreService.swift */; };
+		DA78966ED4D7F19956333CAC /* AppSpacing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44E52FF4BA26715F2029DC77 /* AppSpacing.swift */; };
+		E1CA485D1080FBF26725CC5D /* StatisticsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5842A39B6A7B9FB23AD941CF /* StatisticsService.swift */; };
+		E27D0435767733F5FF7D328A /* AuthenticationUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 097E9454F983191EE1D6CEA2 /* AuthenticationUITests.swift */; };
+		E2C477B3DF5BEEFCF91F8B25 /* StatisticsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E7467760FC4AEB57D4E5CDA /* StatisticsViewModel.swift */; };
+		E2C9F7E4306FD35588C52FEE /* HabitRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E37500929305A455B93352D /* HabitRepositoryProtocol.swift */; };
+		E323C140B77AC734DE6ADC74 /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72891140B70356C0338C49E9 /* RegisterView.swift */; };
+		E55BB447B4D2839774B0750B /* TrackingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3114610458DDFEB3659CD970 /* TrackingViewModel.swift */; };
+		EC936B05423D925FCF1D82A7 /* CategoryBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8D262E950F6A85D1E64D592 /* CategoryBadge.swift */; };
+		EE19D77660FAE45F84D30DE4 /* AuthFormModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A04AFE5FFB999387E79D82F /* AuthFormModel.swift */; };
+		EE9CB4446C259E29F36345D3 /* HabitFormModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F69C62322482DBE4CF4FED8F /* HabitFormModel.swift */; };
+		EEBB4BB234D5A3B0E676C829 /* WeekdaySelector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DCF8574D4A5DAC6A7D51622 /* WeekdaySelector.swift */; };
+		EEEF882E0303D215E6BFF3DE /* String+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C9DD0D3251B6C70A67AC97B /* String+Extensions.swift */; };
+		F320473170C9B76A343DFBDC /* SplashViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1F9672875BE52F7A92E1ECF /* SplashViewModel.swift */; };
+		F475E53D1579289823ED14A4 /* ProgressRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CBD8817E18DA10AC38D4DDE /* ProgressRing.swift */; };
+		F56522ACDDDECF3D25037957 /* HabitHistoryCalendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F9C628A0E09145316C400FF /* HabitHistoryCalendar.swift */; };
+		F6A9FDD5E200EFDD09F914FD /* HabitCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8266BF227ECB8C94989A8EC /* HabitCategory.swift */; };
+		FA1F87A5A4D9ED470014E0D9 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 8723CDDFAA762416EA2FBECE /* FirebaseAuth */; };
+		FA5D37138CEA2FC878D7E21D /* MockHabitRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76306E1974DE402872FDF77E /* MockHabitRepository.swift */; };
+		FBB4397F0DC8AB4A9A378561 /* ArchivedHabitsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D17F1B4D8991B0998736F6D /* ArchivedHabitsView.swift */; };
+		FBE0E3602995744B7798EA54 /* HabitLogRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54E30086A2C19D3852919A75 /* HabitLogRepositoryProtocol.swift */; };
+		FFC82BBF1C4DBD8FD2D54FBE /* HabitSortView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 386394E0C9EAAE83DA67406E /* HabitSortView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		11809352A555BC659DD7F622 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F4E53ACAA3A922218390B50B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DE1D0C35FB358D70C0E95C30;
+			remoteInfo = HabitFlow;
+		};
+		FF353E983866995CDA64642B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F4E53ACAA3A922218390B50B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DE1D0C35FB358D70C0E95C30;
+			remoteInfo = HabitFlow;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0165B01D78692753C611AE97 /* UserSettingsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserSettingsModel.swift; sourceTree = "<group>"; };
+		03E998A81649623A2ACF6504 /* StatusSelector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusSelector.swift; sourceTree = "<group>"; };
+		078E2F67B942BB93F6350E9A /* StatisticsServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsServiceTests.swift; sourceTree = "<group>"; };
+		090C8FD9FAD7307D8A90A99B /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		093EB3EABB44A5B6A4187DCE /* UserRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserRepository.swift; sourceTree = "<group>"; };
+		097E9454F983191EE1D6CEA2 /* AuthenticationUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationUITests.swift; sourceTree = "<group>"; };
+		0C844594FD0F57BD58C9FD65 /* UserRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserRepositoryProtocol.swift; sourceTree = "<group>"; };
+		0DCF8574D4A5DAC6A7D51622 /* WeekdaySelector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeekdaySelector.swift; sourceTree = "<group>"; };
+		0E5827B681070ADCC8A2FD63 /* CategoryDistributionChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryDistributionChart.swift; sourceTree = "<group>"; };
+		118AA496D362AAB90B77BFCD /* ErrorStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorStateView.swift; sourceTree = "<group>"; };
+		14B7120555C6E0A3C6481ABE /* HabitDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitDetailView.swift; sourceTree = "<group>"; };
+		1532FA3EAF128D4CB8B74013 /* ForgotPasswordViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForgotPasswordViewModel.swift; sourceTree = "<group>"; };
+		1772D40894C246E47126E242 /* CustomTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomTextField.swift; sourceTree = "<group>"; };
+		188200A49BD8C21374F9510E /* AppRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRoute.swift; sourceTree = "<group>"; };
+		19B87EFC58F445AF0186AF26 /* UserModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserModel.swift; sourceTree = "<group>"; };
+		1BFA1A22FC3CFAAD06501439 /* HabitLogRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitLogRepository.swift; sourceTree = "<group>"; };
+		1E37500929305A455B93352D /* HabitRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitRepositoryProtocol.swift; sourceTree = "<group>"; };
+		1F3DAC2C30D4F856002A092D /* WeeklyCompletionCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeeklyCompletionCard.swift; sourceTree = "<group>"; };
+		1F3DAC2E30D4F8A8002A092D /* ErrorBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorBanner.swift; sourceTree = "<group>"; };
+		1F3DAC3030D4F8A8002A092D /* SectionHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SectionHeader.swift; sourceTree = "<group>"; };
+		1F3DAC3230D4FDAE002A092D /* HabitFlowTheme.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = HabitFlowTheme.xcassets; sourceTree = "<group>"; };
+		21FA70A11B696B07F81E1AA2 /* HabitModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitModel.swift; sourceTree = "<group>"; };
+		23B2EB355AB1D978B053577E /* ForgotPasswordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForgotPasswordView.swift; sourceTree = "<group>"; };
+		25F10525ED7D4F621A88B52B /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		261B2751F359F9C5A2C46FAD /* HabitMetricsCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitMetricsCard.swift; sourceTree = "<group>"; };
+		2A0FC6E7E69C3B7EA5C3A989 /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		2B0E0333F6D0B72E12C01824 /* EditHabitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditHabitView.swift; sourceTree = "<group>"; };
+		2DBA7AF5A45175AFFC6D304B /* RegisterViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterViewModel.swift; sourceTree = "<group>"; };
+		3114610458DDFEB3659CD970 /* TrackingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackingViewModel.swift; sourceTree = "<group>"; };
+		31446557C97C7984F9813CA4 /* StreakCalculationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreakCalculationTests.swift; sourceTree = "<group>"; };
+		32F50DD48EBBE440E245305E /* AppError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppError.swift; sourceTree = "<group>"; };
+		386394E0C9EAAE83DA67406E /* HabitSortView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitSortView.swift; sourceTree = "<group>"; };
+		38F1186F88CBA4CD8F53ADC4 /* DailyProgressCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyProgressCard.swift; sourceTree = "<group>"; };
+		3C5B8C02FAB4A4B7FE9C31F5 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		3E510E6BF57BE75699060651 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		43D0FA5F53A66025F3CD2CB8 /* BiometricService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BiometricService.swift; sourceTree = "<group>"; };
+		448715D84CF16821AD5A9B5E /* PreviewData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewData.swift; sourceTree = "<group>"; };
+		44E52FF4BA26715F2029DC77 /* AppSpacing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSpacing.swift; sourceTree = "<group>"; };
+		4C78CF3DC0B2D0EB8134C31A /* BiometricViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BiometricViewModel.swift; sourceTree = "<group>"; };
+		4DFA998BE27A8B0C2C6D7CA8 /* HabitFilterModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitFilterModel.swift; sourceTree = "<group>"; };
+		5113FE1553963B7BE6F12BEE /* FirebaseConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseConfig.swift; sourceTree = "<group>"; };
+		519B01C20ED8E11A26765BFF /* BiometricLockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BiometricLockView.swift; sourceTree = "<group>"; };
+		51D49810741AEAEAC0625015 /* DashboardStatsCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardStatsCard.swift; sourceTree = "<group>"; };
+		54E30086A2C19D3852919A75 /* HabitLogRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitLogRepositoryProtocol.swift; sourceTree = "<group>"; };
+		574A30B2C87C8AAB402DDDC7 /* HabitFlowUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HabitFlowUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5842A39B6A7B9FB23AD941CF /* StatisticsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsService.swift; sourceTree = "<group>"; };
+		59354E34C9B0C50C25EAD674 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		59853E251FAA187E6E09CA51 /* MockAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockAuthService.swift; sourceTree = "<group>"; };
+		5A04AFE5FFB999387E79D82F /* AuthFormModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthFormModel.swift; sourceTree = "<group>"; };
+		5AFCD95F1835CF7C966F11DA /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		5C5414FD5FF632A4322133F5 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		5CBD8817E18DA10AC38D4DDE /* ProgressRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressRing.swift; sourceTree = "<group>"; };
+		5DB9AEBE335061BBB16EC185 /* DailyTrackingModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyTrackingModel.swift; sourceTree = "<group>"; };
+		5DE7DBF40215F6A35216E71A /* BiometricSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BiometricSetupView.swift; sourceTree = "<group>"; };
+		5F3646CE70186FBDD1B4C38E /* HabitFlowApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitFlowApp.swift; sourceTree = "<group>"; };
+		5F9C628A0E09145316C400FF /* HabitHistoryCalendar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitHistoryCalendar.swift; sourceTree = "<group>"; };
+		63A74895EFF3D18E50F90A7D /* AddHabitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddHabitView.swift; sourceTree = "<group>"; };
+		63E0A541DC96A7DBF9DC9685 /* Date+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Extensions.swift"; sourceTree = "<group>"; };
+		6570AC015EC4CBA705ECD224 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		657429FE79D255A0ED5BAA4C /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		658442BA4902230097B5664A /* NavigationUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationUITests.swift; sourceTree = "<group>"; };
+		671E152CD76929110E649872 /* AppTypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTypography.swift; sourceTree = "<group>"; };
+		6780F5B589D7D2F61F8F88A9 /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
+		67E17C046549297A30B79222 /* StatisticsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsModel.swift; sourceTree = "<group>"; };
+		69837330260C0809261BB7EC /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		6ACF82323FFEDF84ACF12DF4 /* TodayHabitsSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayHabitsSection.swift; sourceTree = "<group>"; };
+		6CC92AA411AF6E5FB4DD41BC /* DateHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateHelper.swift; sourceTree = "<group>"; };
+		6D17F1B4D8991B0998736F6D /* ArchivedHabitsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchivedHabitsView.swift; sourceTree = "<group>"; };
+		6E7467760FC4AEB57D4E5CDA /* StatisticsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsViewModel.swift; sourceTree = "<group>"; };
+		72891140B70356C0338C49E9 /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
+		76306E1974DE402872FDF77E /* MockHabitRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockHabitRepository.swift; sourceTree = "<group>"; };
+		7725DFFD7F0E230CFDFAAB10 /* TrackingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackingView.swift; sourceTree = "<group>"; };
+		77F441F40C3C21812CB9244A /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		79806F45F4CCABEAC7D69FF5 /* HabitRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitRepository.swift; sourceTree = "<group>"; };
+		79EF25FB32A05C32FA70BA52 /* EditProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileView.swift; sourceTree = "<group>"; };
+		79F3CE935853271016C7EB80 /* HabitLogModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitLogModel.swift; sourceTree = "<group>"; };
+		7A71B13A5979BE7E20613562 /* HabitScheduleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitScheduleTests.swift; sourceTree = "<group>"; };
+		7B761C28F576C4B7B55A262A /* ValidatorsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValidatorsTests.swift; sourceTree = "<group>"; };
+		7E11619D2607863E27129AF7 /* PrimaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryButton.swift; sourceTree = "<group>"; };
+		855E75EECDCCCB947FC002D6 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		87283152A3A260B80DE9875E /* FirestoreService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirestoreService.swift; sourceTree = "<group>"; };
+		87A202257AEB0EA611C340EF /* MockUserRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockUserRepository.swift; sourceTree = "<group>"; };
+		887AACB7F2DB1A3EC3A629AF /* HabitScheduleModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitScheduleModel.swift; sourceTree = "<group>"; };
+		8AE8852C0796E2F0ABAF1CD4 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		8C79B19A2F070BF66144B8D0 /* AddHabitViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddHabitViewModel.swift; sourceTree = "<group>"; };
+		8F4DC78939A0B0C631D0D969 /* StreakCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreakCard.swift; sourceTree = "<group>"; };
+		8F829069440BB231B2F910B9 /* EditProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileViewModel.swift; sourceTree = "<group>"; };
+		9427D06034EE594DFD7AB205 /* HabitDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitDetailViewModel.swift; sourceTree = "<group>"; };
+		949BC48B48DB7EF380DCA52F /* HabitListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitListViewModel.swift; sourceTree = "<group>"; };
+		9603793D39E6732F8BE14354 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		98549E4B39CDB7ED1700609D /* AddHabitViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddHabitViewModelTests.swift; sourceTree = "<group>"; };
+		9C9DD0D3251B6C70A67AC97B /* String+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "String+Extensions.swift"; sourceTree = "<group>"; };
+		A0E6487B7C2467AA351FA958 /* HabitFrequency.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitFrequency.swift; sourceTree = "<group>"; };
+		A2F9BE7B8ABA1024AE754D5B /* EditHabitViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditHabitViewModel.swift; sourceTree = "<group>"; };
+		A37FE9692D90991A5F38D2AB /* HabitFlow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HabitFlow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A8266BF227ECB8C94989A8EC /* HabitCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitCategory.swift; sourceTree = "<group>"; };
+		AE276AC94FF5B3E551F6DE6A /* MockHabitLogRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockHabitLogRepository.swift; sourceTree = "<group>"; };
+		B1309896AA2CB690D196D2DA /* BiometricState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BiometricState.swift; sourceTree = "<group>"; };
+		B2298DF5E375468FEF444C2E /* HabitMetricsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitMetricsModel.swift; sourceTree = "<group>"; };
+		B416EC1EC465003278A691E8 /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		B54CFD5B43FB6E668AACC26D /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		B56CF2D44BE0AE644F6FFD58 /* SecureInputField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecureInputField.swift; sourceTree = "<group>"; };
+		B72C695A0B9BD135B9EA61A8 /* HabitListViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitListViewModelTests.swift; sourceTree = "<group>"; };
+		BACEDD8BBC74E5992ED6039C /* DashboardModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardModel.swift; sourceTree = "<group>"; };
+		BB019384DB7F3B6D93C0C8B2 /* FirebaseAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseAuthService.swift; sourceTree = "<group>"; };
+		BF1B466AE5B72A3D127B3254 /* HabitListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitListView.swift; sourceTree = "<group>"; };
+		C1A75DF41CBE7192FDE233FE /* HabitHistoryRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitHistoryRow.swift; sourceTree = "<group>"; };
+		CBCDDAABDECBBF58C8AB2D30 /* ArchivedHabitsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchivedHabitsViewModel.swift; sourceTree = "<group>"; };
+		CC59FFF520532B36537EEA10 /* MonthlyProgressChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonthlyProgressChart.swift; sourceTree = "<group>"; };
+		CDF8AADA53BCD2F38DA03202 /* Validators.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Validators.swift; sourceTree = "<group>"; };
+		CE3F537183D019A19F0015D5 /* HabitFilterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitFilterView.swift; sourceTree = "<group>"; };
+		D4214415B8A1271543B121C0 /* HabitCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitCard.swift; sourceTree = "<group>"; };
+		D6E064C7629351DAA0B16EAD /* WeeklyProgressChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeeklyProgressChart.swift; sourceTree = "<group>"; };
+		D8B8B66983D152F3F56E17C6 /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		D8D262E950F6A85D1E64D592 /* CategoryBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryBadge.swift; sourceTree = "<group>"; };
+		DB911CF30F97B90F0DBF0569 /* GreetingHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GreetingHeader.swift; sourceTree = "<group>"; };
+		DF2157D1082D4ABB968010A2 /* StatusBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBadge.swift; sourceTree = "<group>"; };
+		E181FAB05EB922B3A5413B96 /* AuthServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthServiceProtocol.swift; sourceTree = "<group>"; };
+		EA732A8D25BF0AA4DADCAFF5 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		EA8CCD61B3DB29ABBD5567A9 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		EAB61BEA4173B9075AE6F5F6 /* HabitCRUDUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitCRUDUITests.swift; sourceTree = "<group>"; };
+		EDA3CE17DA9A0C9CD460B7FE /* HabitFlowTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HabitFlowTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F1F9672875BE52F7A92E1ECF /* SplashViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashViewModel.swift; sourceTree = "<group>"; };
+		F2E340645E92B56AAFAA1912 /* HabitFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitFormView.swift; sourceTree = "<group>"; };
+		F3503090E3FA7876AA8C93D3 /* LoginViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewModel.swift; sourceTree = "<group>"; };
+		F382A1BAF84CD436E33E7E6A /* DashboardViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModelTests.swift; sourceTree = "<group>"; };
+		F51BB0047D61E070D208FD0F /* StreakCalculationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreakCalculationService.swift; sourceTree = "<group>"; };
+		F6918B9BEACD1B021A03DE44 /* AppDependencies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDependencies.swift; sourceTree = "<group>"; };
+		F69C62322482DBE4CF4FED8F /* HabitFormModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitFormModel.swift; sourceTree = "<group>"; };
+		F77CDDE84549B69C22D69A36 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
+		FA9CB94F819625B7C394879A /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		FC8424E89930772A0FEE299C /* HabitStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitStatus.swift; sourceTree = "<group>"; };
+		FFCA213166236FD0C033C5D0 /* HabitScheduleService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitScheduleService.swift; sourceTree = "<group>"; };
+		FFEA9C1C7E84C7EF63F7FBD0 /* View+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+Extensions.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6A89FEC2EE60B18315F7EBD8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F001BC2AF9EB5498B3360756 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AE8C899E389EECB184DC2A58 /* FirebaseCore in Frameworks */,
+				FA1F87A5A4D9ED470014E0D9 /* FirebaseAuth in Frameworks */,
+				2BA2FF888AB2DEA8566331C5 /* FirebaseFirestore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F115AF690239BFBFCB7B4DE6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		03AB27FED576F5EF0C8892C5 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				6E7467760FC4AEB57D4E5CDA /* StatisticsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		05E059E628275AAA65FB602D /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				5AFCD95F1835CF7C966F11DA /* SplashView.swift */,
+				F1F9672875BE52F7A92E1ECF /* SplashViewModel.swift */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		0DED7C5B0BD8EDDBFA8D6359 /* HabitList */ = {
+			isa = PBXGroup;
+			children = (
+				6E7650B298346DE97F56B1EE /* Models */,
+				C5CDC099786AA4438D11E8B5 /* ViewModels */,
+				52AA62327FE6F514192E20B3 /* Views */,
+			);
+			path = HabitList;
+			sourceTree = "<group>";
+		};
+		0E533120F0543151020FEA59 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				2A0FC6E7E69C3B7EA5C3A989 /* AppColors.swift */,
+				44E52FF4BA26715F2029DC77 /* AppSpacing.swift */,
+				EA8CCD61B3DB29ABBD5567A9 /* AppTheme.swift */,
+				671E152CD76929110E649872 /* AppTypography.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		11C1779E22C63CEA57998146 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B2298DF5E375468FEF444C2E /* HabitMetricsModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		1F701E1726435718F4989C92 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				6D17F1B4D8991B0998736F6D /* ArchivedHabitsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		287FB341594E471651CC36F4 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A2F9BE7B8ABA1024AE754D5B /* EditHabitViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		2916E12DBDCA27986F68AD26 /* History */ = {
+			isa = PBXGroup;
+			children = (
+				6F320A6CDF2D45E9E12DBBD7 /* Views */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		2A139BDC61A4994E968FDB6A /* PreviewContent */ = {
+			isa = PBXGroup;
+			children = (
+				448715D84CF16821AD5A9B5E /* PreviewData.swift */,
+			);
+			path = PreviewContent;
+			sourceTree = "<group>";
+		};
+		2C7FF62594EAAE81D4F23174 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				67E17C046549297A30B79222 /* StatisticsModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		2CD983CFDFA4691B2269FDB0 /* HabitDetails */ = {
+			isa = PBXGroup;
+			children = (
+				11C1779E22C63CEA57998146 /* Models */,
+				AFEDBABA6293122AFAC6CA48 /* ViewModels */,
+				B6E1DBF3C76BA14F21FB6BDC /* Views */,
+			);
+			path = HabitDetails;
+			sourceTree = "<group>";
+		};
+		2EFC550ADF9F3F2E5135CE78 /* EditHabit */ = {
+			isa = PBXGroup;
+			children = (
+				287FB341594E471651CC36F4 /* ViewModels */,
+				B8A705FA77BDABA68C120608 /* Views */,
+			);
+			path = EditHabit;
+			sourceTree = "<group>";
+		};
+		2F89896596B15473B2C1F212 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				1BFA1A22FC3CFAAD06501439 /* HabitLogRepository.swift */,
+				79806F45F4CCABEAC7D69FF5 /* HabitRepository.swift */,
+				093EB3EABB44A5B6A4187DCE /* UserRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		3708DB2BEFAE105D3DE93B57 /* Mocks */ = {
+			isa = PBXGroup;
+			children = (
+				59853E251FAA187E6E09CA51 /* MockAuthService.swift */,
+				AE276AC94FF5B3E551F6DE6A /* MockHabitLogRepository.swift */,
+				76306E1974DE402872FDF77E /* MockHabitRepository.swift */,
+				87A202257AEB0EA611C340EF /* MockUserRepository.swift */,
+			);
+			path = Mocks;
+			sourceTree = "<group>";
+		};
+		3B4799ED1EB593C903948661 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				84A3BD25DA5EFDBAC42F54E3 /* Models */,
+				4F08B4EE45994405F1D4DD93 /* ViewModels */,
+				C00ACD127CDDF99895F82268 /* Views */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		3D111262E5BF9E9DBD95C0AE /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				E181FAB05EB922B3A5413B96 /* AuthServiceProtocol.swift */,
+				54E30086A2C19D3852919A75 /* HabitLogRepositoryProtocol.swift */,
+				1E37500929305A455B93352D /* HabitRepositoryProtocol.swift */,
+				0C844594FD0F57BD58C9FD65 /* UserRepositoryProtocol.swift */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		4F08B4EE45994405F1D4DD93 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				25F10525ED7D4F621A88B52B /* SettingsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		5151B46607EBC8890D8DFCC2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A37FE9692D90991A5F38D2AB /* HabitFlow.app */,
+				EDA3CE17DA9A0C9CD460B7FE /* HabitFlowTests.xctest */,
+				574A30B2C87C8AAB402DDDC7 /* HabitFlowUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		52AA62327FE6F514192E20B3 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				CE3F537183D019A19F0015D5 /* HabitFilterView.swift */,
+				BF1B466AE5B72A3D127B3254 /* HabitListView.swift */,
+				386394E0C9EAAE83DA67406E /* HabitSortView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		56B468E9C69429A8335E97ED /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				5DB9AEBE335061BBB16EC185 /* DailyTrackingModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		571745F3E6A732B16AEAD1DE /* HabitFlowUITests */ = {
+			isa = PBXGroup;
+			children = (
+				097E9454F983191EE1D6CEA2 /* AuthenticationUITests.swift */,
+				EAB61BEA4173B9075AE6F5F6 /* HabitCRUDUITests.swift */,
+				658442BA4902230097B5664A /* NavigationUITests.swift */,
+			);
+			path = HabitFlowUITests;
+			sourceTree = "<group>";
+		};
+		5BEBCE0B7B5601498D0C4EB0 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				8F829069440BB231B2F910B9 /* EditProfileViewModel.swift */,
+				F77CDDE84549B69C22D69A36 /* ProfileViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		66E788706BA388E80C77D784 /* AddHabit */ = {
+			isa = PBXGroup;
+			children = (
+				C50AC46B813E93D010571770 /* Models */,
+				8D515664C106B91914758095 /* ViewModels */,
+				9811A243C85120C455FB4EB9 /* Views */,
+			);
+			path = AddHabit;
+			sourceTree = "<group>";
+		};
+		692E1662C33E789F4239D943 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				CBCDDAABDECBBF58C8AB2D30 /* ArchivedHabitsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		6E5F040894EE2DAB4E310BE8 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				FA9CB94F819625B7C394879A /* DashboardViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		6E7650B298346DE97F56B1EE /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4DFA998BE27A8B0C2C6D7CA8 /* HabitFilterModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		6F320A6CDF2D45E9E12DBBD7 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				5F9C628A0E09145316C400FF /* HabitHistoryCalendar.swift */,
+				C1A75DF41CBE7192FDE233FE /* HabitHistoryRow.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		72DD9E40081994CF4B70FC63 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				77F441F40C3C21812CB9244A /* AppConfig.swift */,
+				090C8FD9FAD7307D8A90A99B /* AppCoordinator.swift */,
+				F6918B9BEACD1B021A03DE44 /* AppDependencies.swift */,
+				6570AC015EC4CBA705ECD224 /* AppState.swift */,
+				5113FE1553963B7BE6F12BEE /* FirebaseConfig.swift */,
+				5F3646CE70186FBDD1B4C38E /* HabitFlowApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		75D80E12A4F2AA4C170530B1 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				32F50DD48EBBE440E245305E /* AppError.swift */,
+				B54CFD5B43FB6E668AACC26D /* Constants.swift */,
+				63E0A541DC96A7DBF9DC9685 /* Date+Extensions.swift */,
+				6CC92AA411AF6E5FB4DD41BC /* DateHelper.swift */,
+				9C9DD0D3251B6C70A67AC97B /* String+Extensions.swift */,
+				CDF8AADA53BCD2F38DA03202 /* Validators.swift */,
+				FFEA9C1C7E84C7EF63F7FBD0 /* View+Extensions.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		77BBD600BB06F9BE07A8CA7E /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				66E788706BA388E80C77D784 /* AddHabit */,
+				7815B911AA6572C4BDA00F5C /* Archive */,
+				C6443F52C6C33B40EF3600EE /* Authentication */,
+				B2562FDD0A08504B2C61FBE8 /* Dashboard */,
+				2EFC550ADF9F3F2E5135CE78 /* EditHabit */,
+				2CD983CFDFA4691B2269FDB0 /* HabitDetails */,
+				0DED7C5B0BD8EDDBFA8D6359 /* HabitList */,
+				2916E12DBDCA27986F68AD26 /* History */,
+				FCE53EACE106D7F6D321A916 /* Profile */,
+				3B4799ED1EB593C903948661 /* Settings */,
+				05E059E628275AAA65FB602D /* Splash */,
+				A4E66A0BD5A2CF1D35926F4B /* Statistics */,
+				8C748539506AF2948A433FE9 /* Tracking */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		7815B911AA6572C4BDA00F5C /* Archive */ = {
+			isa = PBXGroup;
+			children = (
+				692E1662C33E789F4239D943 /* ViewModels */,
+				1F701E1726435718F4989C92 /* Views */,
+			);
+			path = Archive;
+			sourceTree = "<group>";
+		};
+		7960948BEAD60A973D55AB45 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				79EF25FB32A05C32FA70BA52 /* EditProfileView.swift */,
+				3C5B8C02FAB4A4B7FE9C31F5 /* ProfileView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7D0232AF9A178011B91301F1 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A8266BF227ECB8C94989A8EC /* HabitCategory.swift */,
+				A0E6487B7C2467AA351FA958 /* HabitFrequency.swift */,
+				79F3CE935853271016C7EB80 /* HabitLogModel.swift */,
+				21FA70A11B696B07F81E1AA2 /* HabitModel.swift */,
+				887AACB7F2DB1A3EC3A629AF /* HabitScheduleModel.swift */,
+				FC8424E89930772A0FEE299C /* HabitStatus.swift */,
+				19B87EFC58F445AF0186AF26 /* UserModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		84A3BD25DA5EFDBAC42F54E3 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				0165B01D78692753C611AE97 /* UserSettingsModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		862BAE349C0C449A832A5BBC /* HabitFlowTests */ = {
+			isa = PBXGroup;
+			children = (
+				3708DB2BEFAE105D3DE93B57 /* Mocks */,
+				98549E4B39CDB7ED1700609D /* AddHabitViewModelTests.swift */,
+				F382A1BAF84CD436E33E7E6A /* DashboardViewModelTests.swift */,
+				B72C695A0B9BD135B9EA61A8 /* HabitListViewModelTests.swift */,
+				7A71B13A5979BE7E20613562 /* HabitScheduleTests.swift */,
+				078E2F67B942BB93F6350E9A /* StatisticsServiceTests.swift */,
+				31446557C97C7984F9813CA4 /* StreakCalculationTests.swift */,
+				7B761C28F576C4B7B55A262A /* ValidatorsTests.swift */,
+			);
+			path = HabitFlowTests;
+			sourceTree = "<group>";
+		};
+		8C748539506AF2948A433FE9 /* Tracking */ = {
+			isa = PBXGroup;
+			children = (
+				56B468E9C69429A8335E97ED /* Models */,
+				A451AFC4004899806ED2162B /* ViewModels */,
+				D97564CB831BF764CD8CD768 /* Views */,
+			);
+			path = Tracking;
+			sourceTree = "<group>";
+		};
+		8D515664C106B91914758095 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				8C79B19A2F070BF66144B8D0 /* AddHabitViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		91E2C6D45A937F0A3F9F4616 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				4C78CF3DC0B2D0EB8134C31A /* BiometricViewModel.swift */,
+				1532FA3EAF128D4CB8B74013 /* ForgotPasswordViewModel.swift */,
+				F3503090E3FA7876AA8C93D3 /* LoginViewModel.swift */,
+				2DBA7AF5A45175AFFC6D304B /* RegisterViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		931BAC40E0989DC841B8C1D2 = {
+			isa = PBXGroup;
+			children = (
+				BD7045741882EA680F93D885 /* HabitFlow */,
+				862BAE349C0C449A832A5BBC /* HabitFlowTests */,
+				571745F3E6A732B16AEAD1DE /* HabitFlowUITests */,
+				5151B46607EBC8890D8DFCC2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		936B45F2582B015B726F213D /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				188200A49BD8C21374F9510E /* AppRoute.swift */,
+				9603793D39E6732F8BE14354 /* MainTabView.swift */,
+				59354E34C9B0C50C25EAD674 /* RootView.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		9811A243C85120C455FB4EB9 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				63A74895EFF3D18E50F90A7D /* AddHabitView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A451AFC4004899806ED2162B /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				3114610458DDFEB3659CD970 /* TrackingViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A4E66A0BD5A2CF1D35926F4B /* Statistics */ = {
+			isa = PBXGroup;
+			children = (
+				2C7FF62594EAAE81D4F23174 /* Models */,
+				03AB27FED576F5EF0C8892C5 /* ViewModels */,
+				AFD55C189A91DD5EC1BB78BC /* Views */,
+			);
+			path = Statistics;
+			sourceTree = "<group>";
+		};
+		AFD55C189A91DD5EC1BB78BC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				0E5827B681070ADCC8A2FD63 /* CategoryDistributionChart.swift */,
+				CC59FFF520532B36537EEA10 /* MonthlyProgressChart.swift */,
+				D8B8B66983D152F3F56E17C6 /* StatisticsView.swift */,
+				D6E064C7629351DAA0B16EAD /* WeeklyProgressChart.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AFEDBABA6293122AFAC6CA48 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				9427D06034EE594DFD7AB205 /* HabitDetailViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		B2562FDD0A08504B2C61FBE8 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				E13D0A3DF667BCFEBB0BF7C2 /* Models */,
+				6E5F040894EE2DAB4E310BE8 /* ViewModels */,
+				E4EC046E2A6FB07BA85F299B /* Views */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		B6E1DBF3C76BA14F21FB6BDC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				14B7120555C6E0A3C6481ABE /* HabitDetailView.swift */,
+				261B2751F359F9C5A2C46FAD /* HabitMetricsCard.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B8A705FA77BDABA68C120608 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2B0E0333F6D0B72E12C01824 /* EditHabitView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		BD7045741882EA680F93D885 /* HabitFlow */ = {
+			isa = PBXGroup;
+			children = (
+				72DD9E40081994CF4B70FC63 /* App */,
+				E98F16FCC62F3A395C20A7DE /* Core */,
+				77BBD600BB06F9BE07A8CA7E /* Features */,
+				2A139BDC61A4994E968FDB6A /* PreviewContent */,
+				D7E2C4092950428A5A8EBE44 /* Resources */,
+				F662730421B1FC3010CC0054 /* Shared */,
+			);
+			path = HabitFlow;
+			sourceTree = "<group>";
+		};
+		C00ACD127CDDF99895F82268 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				69837330260C0809261BB7EC /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		C50AC46B813E93D010571770 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F69C62322482DBE4CF4FED8F /* HabitFormModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		C5CDC099786AA4438D11E8B5 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				949BC48B48DB7EF380DCA52F /* HabitListViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		C6443F52C6C33B40EF3600EE /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				F9A421B2B56C720F7D6EC3D3 /* Models */,
+				91E2C6D45A937F0A3F9F4616 /* ViewModels */,
+				CE15B85C889D0CEBB93B5FDF /* Views */,
+			);
+			path = Authentication;
+			sourceTree = "<group>";
+		};
+		CE15B85C889D0CEBB93B5FDF /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				519B01C20ED8E11A26765BFF /* BiometricLockView.swift */,
+				5DE7DBF40215F6A35216E71A /* BiometricSetupView.swift */,
+				23B2EB355AB1D978B053577E /* ForgotPasswordView.swift */,
+				EA732A8D25BF0AA4DADCAFF5 /* LoginView.swift */,
+				72891140B70356C0338C49E9 /* RegisterView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D447D3F95F870385E9FC7D80 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				43D0FA5F53A66025F3CD2CB8 /* BiometricService.swift */,
+				BB019384DB7F3B6D93C0C8B2 /* FirebaseAuthService.swift */,
+				87283152A3A260B80DE9875E /* FirestoreService.swift */,
+				FFCA213166236FD0C033C5D0 /* HabitScheduleService.swift */,
+				855E75EECDCCCB947FC002D6 /* KeychainService.swift */,
+				8AE8852C0796E2F0ABAF1CD4 /* NotificationService.swift */,
+				5842A39B6A7B9FB23AD941CF /* StatisticsService.swift */,
+				F51BB0047D61E070D208FD0F /* StreakCalculationService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		D7E2C4092950428A5A8EBE44 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				3E510E6BF57BE75699060651 /* Assets.xcassets */,
+				657429FE79D255A0ED5BAA4C /* GoogleService-Info.plist */,
+				1F3DAC3230D4FDAE002A092D /* HabitFlowTheme.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		D97564CB831BF764CD8CD768 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7725DFFD7F0E230CFDFAAB10 /* TrackingView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E13D0A3DF667BCFEBB0BF7C2 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BACEDD8BBC74E5992ED6039C /* DashboardModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E4EC046E2A6FB07BA85F299B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				38F1186F88CBA4CD8F53ADC4 /* DailyProgressCard.swift */,
+				51D49810741AEAEAC0625015 /* DashboardStatsCard.swift */,
+				5C5414FD5FF632A4322133F5 /* DashboardView.swift */,
+				DB911CF30F97B90F0DBF0569 /* GreetingHeader.swift */,
+				6ACF82323FFEDF84ACF12DF4 /* TodayHabitsSection.swift */,
+				1F3DAC2C30D4F856002A092D /* WeeklyCompletionCard.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E98F16FCC62F3A395C20A7DE /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				7D0232AF9A178011B91301F1 /* Models */,
+				3D111262E5BF9E9DBD95C0AE /* Protocols */,
+				2F89896596B15473B2C1F212 /* Repositories */,
+				D447D3F95F870385E9FC7D80 /* Services */,
+				75D80E12A4F2AA4C170530B1 /* Utilities */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		E9A5FE57A4D2F680A147B13A /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				D8D262E950F6A85D1E64D592 /* CategoryBadge.swift */,
+				1772D40894C246E47126E242 /* CustomTextField.swift */,
+				B416EC1EC465003278A691E8 /* EmptyStateView.swift */,
+				118AA496D362AAB90B77BFCD /* ErrorStateView.swift */,
+				D4214415B8A1271543B121C0 /* HabitCard.swift */,
+				F2E340645E92B56AAFAA1912 /* HabitFormView.swift */,
+				6780F5B589D7D2F61F8F88A9 /* LoadingView.swift */,
+				7E11619D2607863E27129AF7 /* PrimaryButton.swift */,
+				5CBD8817E18DA10AC38D4DDE /* ProgressRing.swift */,
+				B56CF2D44BE0AE644F6FFD58 /* SecureInputField.swift */,
+				DF2157D1082D4ABB968010A2 /* StatusBadge.swift */,
+				03E998A81649623A2ACF6504 /* StatusSelector.swift */,
+				8F4DC78939A0B0C631D0D969 /* StreakCard.swift */,
+				0DCF8574D4A5DAC6A7D51622 /* WeekdaySelector.swift */,
+				1F3DAC2E30D4F8A8002A092D /* ErrorBanner.swift */,
+				1F3DAC3030D4F8A8002A092D /* SectionHeader.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		F662730421B1FC3010CC0054 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				E9A5FE57A4D2F680A147B13A /* Components */,
+				936B45F2582B015B726F213D /* Navigation */,
+				0E533120F0543151020FEA59 /* Theme */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		F9A421B2B56C720F7D6EC3D3 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				5A04AFE5FFB999387E79D82F /* AuthFormModel.swift */,
+				B1309896AA2CB690D196D2DA /* BiometricState.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FCE53EACE106D7F6D321A916 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				5BEBCE0B7B5601498D0C4EB0 /* ViewModels */,
+				7960948BEAD60A973D55AB45 /* Views */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		61D77B10DAA0E2C9E9089202 /* HabitFlowUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EAA76AFA103537F6EE93441F /* Build configuration list for PBXNativeTarget "HabitFlowUITests" */;
+			buildPhases = (
+				423EFCB277D7681AE02FDA70 /* Sources */,
+				6A89FEC2EE60B18315F7EBD8 /* Frameworks */,
+				9360D88C516DDD3D4BB42B7D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8B7B95C538CFBADCE52AE1C8 /* PBXTargetDependency */,
+			);
+			name = HabitFlowUITests;
+			productName = HabitFlowUITests;
+			productReference = 574A30B2C87C8AAB402DDDC7 /* HabitFlowUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		7F59F0BD0FDE4AE9F83A967C /* HabitFlowTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D2BE3DDC22BFECC3C59645DA /* Build configuration list for PBXNativeTarget "HabitFlowTests" */;
+			buildPhases = (
+				B6F43314D0693B2B792DAE17 /* Sources */,
+				F115AF690239BFBFCB7B4DE6 /* Frameworks */,
+				2BD6B9B82414E6AB1198F133 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AC56FEA34320AF0CEBFE18E6 /* PBXTargetDependency */,
+			);
+			name = HabitFlowTests;
+			productName = HabitFlowTests;
+			productReference = EDA3CE17DA9A0C9CD460B7FE /* HabitFlowTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DE1D0C35FB358D70C0E95C30 /* HabitFlow */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 23746EFE221170E24101FE05 /* Build configuration list for PBXNativeTarget "HabitFlow" */;
+			buildPhases = (
+				8682261519D15BD64A9E5D31 /* Sources */,
+				F001BC2AF9EB5498B3360756 /* Frameworks */,
+				E28FAD8F60ECDED9B4AD087A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HabitFlow;
+			packageProductDependencies = (
+				2B9DF0A1F42BDEB16657BA1A /* FirebaseCore */,
+				8723CDDFAA762416EA2FBECE /* FirebaseAuth */,
+				4D892177225CC1C99DF8C350 /* FirebaseFirestore */,
+			);
+			productName = HabitFlow;
+			productReference = A37FE9692D90991A5F38D2AB /* HabitFlow.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F4E53ACAA3A922218390B50B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					61D77B10DAA0E2C9E9089202 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = DE1D0C35FB358D70C0E95C30;
+					};
+					7F59F0BD0FDE4AE9F83A967C = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = DE1D0C35FB358D70C0E95C30;
+					};
+					DE1D0C35FB358D70C0E95C30 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "HabitFlow" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 931BAC40E0989DC841B8C1D2;
+			packageReferences = (
+				F99211EE7ED21E28D7620851 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			productRefGroup = 5151B46607EBC8890D8DFCC2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DE1D0C35FB358D70C0E95C30 /* HabitFlow */,
+				7F59F0BD0FDE4AE9F83A967C /* HabitFlowTests */,
+				61D77B10DAA0E2C9E9089202 /* HabitFlowUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2BD6B9B82414E6AB1198F133 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9360D88C516DDD3D4BB42B7D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E28FAD8F60ECDED9B4AD087A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				19ABB2FB8F7BE1C0F57D7E65 /* Assets.xcassets in Resources */,
+				A209907F624157C4157751CA /* GoogleService-Info.plist in Resources */,
+				1F3DAC3330D4FDAE002A092D /* HabitFlowTheme.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		423EFCB277D7681AE02FDA70 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E27D0435767733F5FF7D328A /* AuthenticationUITests.swift in Sources */,
+				D74D634EB8EC40D03B8073CD /* HabitCRUDUITests.swift in Sources */,
+				5C9B54ABF09D3F715FE6AA6F /* NavigationUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8682261519D15BD64A9E5D31 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0E77D983348D8CF081A15A91 /* AppConfig.swift in Sources */,
+				C362C44A43F3FE0E66C2C464 /* AppCoordinator.swift in Sources */,
+				6F46342E290518BCDF47DCB3 /* AppDependencies.swift in Sources */,
+				AC6762738097AB61114E3553 /* AppState.swift in Sources */,
+				11A4D58F65225F2338109FC9 /* FirebaseConfig.swift in Sources */,
+				C996B727F61C899397E41053 /* HabitFlowApp.swift in Sources */,
+				F6A9FDD5E200EFDD09F914FD /* HabitCategory.swift in Sources */,
+				83BAC821C8647614AE808B41 /* HabitFrequency.swift in Sources */,
+				868B3E1160523EDBBB94CCBA /* HabitLogModel.swift in Sources */,
+				1F3DAC2F30D4F8A8002A092D /* ErrorBanner.swift in Sources */,
+				3C6F023FE689DEF7764A6733 /* HabitModel.swift in Sources */,
+				1F3DAC2D30D4F856002A092D /* WeeklyCompletionCard.swift in Sources */,
+				9F43F8544F027F73EBDA5E3A /* HabitScheduleModel.swift in Sources */,
+				4F1712F6A922B64B860F60B5 /* HabitStatus.swift in Sources */,
+				3D64B084E231C57C5DEFD5A7 /* UserModel.swift in Sources */,
+				B8723521A85D58F7C939809E /* AuthServiceProtocol.swift in Sources */,
+				FBE0E3602995744B7798EA54 /* HabitLogRepositoryProtocol.swift in Sources */,
+				E2C9F7E4306FD35588C52FEE /* HabitRepositoryProtocol.swift in Sources */,
+				1C77F9A45BD360D1DC07E28B /* UserRepositoryProtocol.swift in Sources */,
+				C3F6D424A441FDCDF6616686 /* HabitLogRepository.swift in Sources */,
+				A308303F9B5DB3DF842487C7 /* HabitRepository.swift in Sources */,
+				3A25CB0A58A391ADBF95AEBC /* UserRepository.swift in Sources */,
+				B567894652773280FB8B9BF4 /* BiometricService.swift in Sources */,
+				50A111254D4E175ADA1A8E16 /* FirebaseAuthService.swift in Sources */,
+				D7B490D333F3EF771EE9EF07 /* FirestoreService.swift in Sources */,
+				8A51486A22C71E2982FC2D82 /* HabitScheduleService.swift in Sources */,
+				1F3DAC3130D4F8A8002A092D /* SectionHeader.swift in Sources */,
+				95760167F53FFF1C0611C9E8 /* KeychainService.swift in Sources */,
+				9AAB13B07B1940A9E2E982C5 /* NotificationService.swift in Sources */,
+				E1CA485D1080FBF26725CC5D /* StatisticsService.swift in Sources */,
+				B264D3824F981F001D5950EC /* StreakCalculationService.swift in Sources */,
+				1590BFFA81C0C28690EF9EC2 /* AppError.swift in Sources */,
+				A8904836CA6984400D5B218A /* Constants.swift in Sources */,
+				B563881E471C3CD9E03A1731 /* Date+Extensions.swift in Sources */,
+				0BDD49A11D935662C556AA26 /* DateHelper.swift in Sources */,
+				EEEF882E0303D215E6BFF3DE /* String+Extensions.swift in Sources */,
+				0C759F16F390784E38C9D272 /* Validators.swift in Sources */,
+				D29F8119C7C7A62D018CEA62 /* View+Extensions.swift in Sources */,
+				EE9CB4446C259E29F36345D3 /* HabitFormModel.swift in Sources */,
+				C3C35D19491B5AC0C26B9F73 /* AddHabitViewModel.swift in Sources */,
+				1AE5E33A0AC1871157F8DCDF /* AddHabitView.swift in Sources */,
+				0DE284C673BD9A5765036833 /* ArchivedHabitsViewModel.swift in Sources */,
+				FBB4397F0DC8AB4A9A378561 /* ArchivedHabitsView.swift in Sources */,
+				EE19D77660FAE45F84D30DE4 /* AuthFormModel.swift in Sources */,
+				CB19E1E811D3617D0255FDF3 /* BiometricState.swift in Sources */,
+				2104AEA2FEE3B9D3124CD703 /* BiometricViewModel.swift in Sources */,
+				AD88E0F5991F0B685EC5E8CD /* ForgotPasswordViewModel.swift in Sources */,
+				B738AF9CDE9FDDE66D5C1C8E /* LoginViewModel.swift in Sources */,
+				866D5356AB678F66AC5FD2B2 /* RegisterViewModel.swift in Sources */,
+				10141E2594C6BFC580E457B4 /* BiometricLockView.swift in Sources */,
+				89676C412CEBB484EA5276E5 /* BiometricSetupView.swift in Sources */,
+				89D40F4A795566EC5000943D /* ForgotPasswordView.swift in Sources */,
+				9A01F17BE5D902B82F3B59A1 /* LoginView.swift in Sources */,
+				E323C140B77AC734DE6ADC74 /* RegisterView.swift in Sources */,
+				4191902BB59C5C60F05B365E /* DashboardModel.swift in Sources */,
+				84859D14A4A6AE097B54A6F9 /* DashboardViewModel.swift in Sources */,
+				4055FE087FE5CAEB52E9E2C4 /* DailyProgressCard.swift in Sources */,
+				598948C72BE4068FF923D5CB /* DashboardStatsCard.swift in Sources */,
+				6F3AF01463E736FE5D611176 /* DashboardView.swift in Sources */,
+				2EB9D568306CCC00058EE29D /* GreetingHeader.swift in Sources */,
+				3457851CA9F48BA9257AD23D /* TodayHabitsSection.swift in Sources */,
+				44436A1A43C6A343E59A16A9 /* EditHabitViewModel.swift in Sources */,
+				D323956E8BC67C136F01B2A6 /* EditHabitView.swift in Sources */,
+				3C7688B28278515E69BE81DD /* HabitMetricsModel.swift in Sources */,
+				0C9AE73AE95BAD24500EC830 /* HabitDetailViewModel.swift in Sources */,
+				BA7F7ABB38ECB00DF8030997 /* HabitDetailView.swift in Sources */,
+				0CC10ADFB3F51F1811807FB3 /* HabitMetricsCard.swift in Sources */,
+				864943CCD1297BA0BF522F20 /* HabitFilterModel.swift in Sources */,
+				14B1C9641513D1F4BE9B9A40 /* HabitListViewModel.swift in Sources */,
+				9A6D6403C5D3FBEDF7B7F378 /* HabitFilterView.swift in Sources */,
+				01E9E25FF59C74D9B6C794C6 /* HabitListView.swift in Sources */,
+				FFC82BBF1C4DBD8FD2D54FBE /* HabitSortView.swift in Sources */,
+				F56522ACDDDECF3D25037957 /* HabitHistoryCalendar.swift in Sources */,
+				A14E9B508B0F47D148804171 /* HabitHistoryRow.swift in Sources */,
+				10D277926B708DB08F5E1FED /* EditProfileViewModel.swift in Sources */,
+				1440915344B42E57087E5284 /* ProfileViewModel.swift in Sources */,
+				838FCB76991B41DA1D9FB81E /* EditProfileView.swift in Sources */,
+				A20AB558E91E5DAE439E33A4 /* ProfileView.swift in Sources */,
+				910454BC1CA02E0BDC7D7802 /* UserSettingsModel.swift in Sources */,
+				735240975DDB17BE68B8F69B /* SettingsViewModel.swift in Sources */,
+				5E3BF468F73BFEDB8C32BA64 /* SettingsView.swift in Sources */,
+				CFE1B1EC7199FC11FFA3C1DA /* SplashView.swift in Sources */,
+				F320473170C9B76A343DFBDC /* SplashViewModel.swift in Sources */,
+				C27B65CE072DF23CC90B1E33 /* StatisticsModel.swift in Sources */,
+				E2C477B3DF5BEEFCF91F8B25 /* StatisticsViewModel.swift in Sources */,
+				52FF0468DAF92B76A64E6C26 /* CategoryDistributionChart.swift in Sources */,
+				918722430C619CBACD2BAE42 /* MonthlyProgressChart.swift in Sources */,
+				533F9F445081E3DD06B07E3B /* StatisticsView.swift in Sources */,
+				9A60B510A1DDBCF3A357C05B /* WeeklyProgressChart.swift in Sources */,
+				AEFDAAE8119F9C8097FF3F27 /* DailyTrackingModel.swift in Sources */,
+				E55BB447B4D2839774B0750B /* TrackingViewModel.swift in Sources */,
+				35367D8557B92ED1F8B8192D /* TrackingView.swift in Sources */,
+				3D08AC54E7133828B3F6C28D /* PreviewData.swift in Sources */,
+				EC936B05423D925FCF1D82A7 /* CategoryBadge.swift in Sources */,
+				69BB1C5BB7F2BA005CF209C1 /* CustomTextField.swift in Sources */,
+				CE3AB689020923A9E734A166 /* EmptyStateView.swift in Sources */,
+				8DA8D2B332FA67F6922D5F21 /* ErrorStateView.swift in Sources */,
+				99D4BDAD1E263BA50AF080BD /* HabitCard.swift in Sources */,
+				05D2DB85EBDC0A3F5A41ADA3 /* HabitFormView.swift in Sources */,
+				B0B109573108DB4EE80FDD96 /* LoadingView.swift in Sources */,
+				AB448F1F3EC9AB76F9A59A02 /* PrimaryButton.swift in Sources */,
+				F475E53D1579289823ED14A4 /* ProgressRing.swift in Sources */,
+				27A168D2BE1A582832694D03 /* SecureInputField.swift in Sources */,
+				09DE728AE4406C3D6786B7E4 /* StatusBadge.swift in Sources */,
+				901FAED85FA43CA808F80BE0 /* StatusSelector.swift in Sources */,
+				99BACC89A24894B325694151 /* StreakCard.swift in Sources */,
+				EEBB4BB234D5A3B0E676C829 /* WeekdaySelector.swift in Sources */,
+				CFDAD56C45941E35EE52850E /* AppRoute.swift in Sources */,
+				97197C024E58C36B8BC37FC1 /* MainTabView.swift in Sources */,
+				73408F54F809FCF247AF82BF /* RootView.swift in Sources */,
+				15CBBAEF2CAF1AA773ABF321 /* AppColors.swift in Sources */,
+				DA78966ED4D7F19956333CAC /* AppSpacing.swift in Sources */,
+				580C8DDACAF7F86C8E632688 /* AppTheme.swift in Sources */,
+				40014B20D9D4AF6E1A078586 /* AppTypography.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B6F43314D0693B2B792DAE17 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				58347ED1CDA3EC8ECDC993E1 /* AddHabitViewModelTests.swift in Sources */,
+				56EB748BB8AE25AC458C9E44 /* DashboardViewModelTests.swift in Sources */,
+				5573151946EBD8B12C975D39 /* HabitListViewModelTests.swift in Sources */,
+				53098C546C47A2E0BF8C55BD /* HabitScheduleTests.swift in Sources */,
+				45C43BE6B05959BCC287A754 /* StatisticsServiceTests.swift in Sources */,
+				5789F1A18CFF6645509CDE7D /* StreakCalculationTests.swift in Sources */,
+				390E63CB3A9DA33D13B067F8 /* ValidatorsTests.swift in Sources */,
+				7DA0B123C5F14B397C2AAB33 /* MockAuthService.swift in Sources */,
+				3B31F0CAC746A0FF5F33FC2F /* MockHabitLogRepository.swift in Sources */,
+				FA5D37138CEA2FC878D7E21D /* MockHabitRepository.swift in Sources */,
+				9E626AF634BF1E3A7C8D7211 /* MockUserRepository.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8B7B95C538CFBADCE52AE1C8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DE1D0C35FB358D70C0E95C30 /* HabitFlow */;
+			targetProxy = FF353E983866995CDA64642B /* PBXContainerItemProxy */;
+		};
+		AC56FEA34320AF0CEBFE18E6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DE1D0C35FB358D70C0E95C30 /* HabitFlow */;
+			targetProxy = 11809352A555BC659DD7F622 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		01172647D9872636A9E33D38 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		6A7A9C00E9D82F8B527AF6B5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		6CEB8EF293296580F8CA3F13 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.habitflow.habittracker.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = HabitFlow;
+			};
+			name = Release;
+		};
+		70A5F3AAC43D0790B57ED51A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = HabitFlow;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "HabitFlow uses Face ID to protect your private habit routines and progress.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.habitflow.habittracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		78662E23702DBF39DF78050E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.habitflow.habittracker.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = HabitFlow;
+			};
+			name = Debug;
+		};
+		7A6254D73776E919A898BF59 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.habitflow.habittracker.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HabitFlow.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HabitFlow";
+			};
+			name = Debug;
+		};
+		7EB3E2C335E8159349623C2B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.habitflow.habittracker.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HabitFlow.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HabitFlow";
+			};
+			name = Release;
+		};
+		967DE5DAE8F9C3546488D3FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = HabitFlow;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "HabitFlow uses Face ID to protect your private habit routines and progress.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.habitflow.habittracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		23746EFE221170E24101FE05 /* Build configuration list for PBXNativeTarget "HabitFlow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				967DE5DAE8F9C3546488D3FD /* Debug */,
+				70A5F3AAC43D0790B57ED51A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "HabitFlow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A7A9C00E9D82F8B527AF6B5 /* Debug */,
+				01172647D9872636A9E33D38 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D2BE3DDC22BFECC3C59645DA /* Build configuration list for PBXNativeTarget "HabitFlowTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7A6254D73776E919A898BF59 /* Debug */,
+				7EB3E2C335E8159349623C2B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EAA76AFA103537F6EE93441F /* Build configuration list for PBXNativeTarget "HabitFlowUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				78662E23702DBF39DF78050E /* Debug */,
+				6CEB8EF293296580F8CA3F13 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		F99211EE7ED21E28D7620851 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2B9DF0A1F42BDEB16657BA1A /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F99211EE7ED21E28D7620851 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		4D892177225CC1C99DF8C350 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F99211EE7ED21E28D7620851 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		8723CDDFAA762416EA2FBECE /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F99211EE7ED21E28D7620851 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = F4E53ACAA3A922218390B50B /* Project object */;
+}

@@ -1,0 +1,5 @@
+{
+  "projects": {
+    "default": "your-habitflow-firebase-project-id"
+  }
+}

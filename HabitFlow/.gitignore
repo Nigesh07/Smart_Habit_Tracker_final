@@ -1,0 +1,42 @@
+# Xcode
+DerivedData/
+build/
+*.xcuserdata
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Firebase & Local Secrets
+GoogleService-Info.plist
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+.firebase/
+.firebaserc
+*service-account*.json
+*serviceAccount*.json
+*adminsdk*.json
+.env
+.env.*
+
+# Node / Backend Emulator Tests
+Backend/node_modules/
+node_modules/
+npm-debug.log*
+
+# macOS & Temporary
+.DS_Store
+*.swp
+*.swo
+*~
